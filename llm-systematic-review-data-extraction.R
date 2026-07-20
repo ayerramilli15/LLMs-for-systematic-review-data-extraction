@@ -4,9 +4,10 @@
 # ---------------------------------------------------------------
 # Author:        Dr Arvind Yerramilli
 # Contact:       arvind.yerramilli@unimelb.edu.au
-# Study:         Evaluation of large language models for data
-#                extraction in systematic review (proof-of-concept)
-# Last updated:  13-06-2026
+# Study:         A proof-of-concept performance evaluation of six large 
+#                language models for semi-automated data extraction in 
+#                a systematic review on infectious diseases clinical trials
+# Last updated:  20-07-2026
 # R version:     4.5.0 (2025-04-11 ucrt)
 #
 # Description
